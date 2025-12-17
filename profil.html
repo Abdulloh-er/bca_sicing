@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+    <link rel="shortcut icon" href="favicon/favicon.ico" type="image/x-icon" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+      html,
+      body {
+        width: 100%;
+        overflow-x: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="bg-[#32CBD0] px-6 py-4 flex justify-between items-center relative z-50">
+      <!-- Logo -->
+      <img src="img/logbca.svg" alt="logo" class="w-38" />
+
+      <!-- Hamburger Button (Muncul hanya di Tablet & HP) -->
+      <button id="menu-btn" class="md:hidden text-white text-3xl focus:outline-none">☰</button>
+
+      <!-- Menu -->
+      <div id="menu" class="hidden md:flex absolute md:static top-20 left-0 w-full md:w-auto bg-[#32CBD0] md:bg-transparent z-40">
+        <ul class="flex flex-col md:flex-row gap-5 text-white p-5 md:p-0">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="tatakelola.html">Tata kelola</a></li>
+          <li><a href="karir.html">Karir</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section data-aos="zoom-in" class="bg-[#32CBD0] p-18 flex flex-col md:flex-row justify-around items-center text-center md:text-left">
+      <div>
+        <h1 class="text-5xl md:text-7xl text-white mb-12 font-bold">
+          Tentang <br />
+          BCA Digital
+        </h1>
+        <p class="text-white text-xl">Kami adalah bank yang lahir seutuhnya dalam dunia digital.</p>
+      </div>
+
+      <div class="w-80 md:w-140 mt-10 md:mt-0">
+        <img src="img/25310-removebg-preview.png" alt="" class="mx-auto md:mx-0" />
+      </div>
+    </section>
+
+    <section data-aos="zoom-in" data-aos-duration="1000" class="px-6 md:px-20 lg:px-40 py-20 bg-gray-50 text-gray-800">
+      <div class="max-w-5xl mx-auto tracking-wide leading-normal text-2xl">
+        <!-- Paragraf Pertama (Selalu tampil) -->
+        <p>
+          <span class="block mb-4"> Kami hadir untuk kamu, para <b>digital savvy</b> yang menginginkan cara baru dalam urusan perbankan. </span>
+          <span class="block mb-4"> Lewat platform yang akan terus dikembangkan sesuai kemajuan teknologi, <b>BCA Digital</b> akan selalu berusaha untuk bisa menjadi jawaban atas kebutuhan finansial kamu. </span>
+        </p>
+
+        <!-- Konten Sisanya (Hidden by default) -->
+        <div id="moreContent" class="hidden space-y-12 mt-10">
+          <p>
+            <span class="block mb-4"> Layaknya teman, <b>BCA Digital</b> ingin tumbuh bersama dengan para nasabah. </span>
+            <span class="block mb-4"> Kami ada untuk menyebarkan <i>good vibes</i> dan memberikan semangat dalam memulai langkahmu mewujudkan mimpi jadi kenyataan. </span>
+          </p>
+
+          <p>
+            <span class="block mb-4"> <i>Katanya tak kenal maka tak sayang.</i> Biar lebih akrab, berikut sekilas sejarah tentang kami. </span>
+            <span class="block mb-4"> Sebelumnya <b>PT Bank Digital BCA (BCA Digital)</b> itu adalah <b>PT Bank Royal Indonesia (Royal Bank)</b> yang diakuisisi oleh <b>PT Bank Central Asia Tbk (BCA)</b> pada akhir tahun 2019. </span>
+            <span class="block mb-4"> Dengan identitas baru ini, <b>BCA Digital</b> berkomitmen untuk terus meracik ide baru untuk inovasi layanan dan produk perbankan yang selalu bikin kamu berkata, <i>“untung ada BCA Digital!”</i> </span>
+          </p>
+
+          <p>
+            <span class="block mb-4"> Dan tanpa melupakan hal terpenting, <b>BCA Digital</b> akan selalu meninggalkan dampak positif dalam setiap jejak langkah kami demi menciptakan dunia yang <i>sustain</i> dan lebih baik. </span>
+          </p>
+
+          <p class="italic">
+            <span class="block mb-4">
+              Sesuai <b>Surat Keputusan Deputi Komisioner Pengawas Perbankan I Otoritas Jasa Keuangan Nomor KEP-92/PB.1/2020</b> tertanggal 19 Mei 2020 tentang Penetapan Penggunaan Izin Usaha Atas Nama PT Bank Royal Indonesia menjadi Izin
+              Usaha Atas Nama <b>PT Bank Digital BCA</b>.
+            </span>
+          </p>
+        </div>
+
+        <!-- Tombol -->
+        <button id="toggleBtn" class="mt-8 inline-block text-lg font-semibold hover:underline focus:outline-none text-[#32CBD0]">Read More</button>
+      </div>
+    </section>
+
+    <section data-aos="zoom-in-up" data-aos-duration="1000" class="bg-[#2d9ea2] w-300 max-w-full mx-auto h-200 mb-12 rounded flex justify-between relative flex-col md:flex-row overflow-hidden">
+      <div class=""></div>
+
+      <div class="w-70 h-70 rounded absolute -top-1.5 -right-2.5 bg-[#108c9f] hidden md:block"></div>
+
+      <div class="text-white p-10 md:p-22 z-10 text-center md:text-left">
+        <h1 class="text-4xl md:text-6xl pb-8"><b>VISI</b></h1>
+        <p class="tracking-wider text-lg md:text-xl mb-22">
+          Menjadi bank digital pilihan <br class="hidden md:block" />
+          utama masyarakat
+        </p>
+
+        <h1 class="text-4xl md:text-6xl pb-8"><b>MISI</b></h1>
+        <p class="tracking-wider text-lg md:text-xl pb-8">
+          • Memahami beragam <br class="hidden md:block" />
+          kebutuhan nasabah dan <br class="hidden md:block" />
+          memberikan layanan finansial <br class="hidden md:block" />
+          yang tepat demi tercapainya <br class="hidden md:block" />
+          kepuasan optimal bagi nasabah, <br class="hidden md:block" />
+          dengan memanfaatkan <br class="hidden md:block" />
+          teknologi tepat guna
+        </p>
+        <p class="tracking-wider text-lg md:text-xl">
+          • Memberikan nilai tambah bagi <br class="hidden md:block" />
+          para pemangku kepentingan
+        </p>
+      </div>
+
+      <div class="w-70 h-50 rounded absolute bottom-1.5 right-122 bg-[#24d6f1] hidden md:block"></div>
+    </section>
+
+    <section data-aos="zoom-in-left" data-aos-duration="1000" class="w-full bg-[#30CED1] py-10">
+      <div class="relative max-w-5xl mx-auto overflow-hidden rounded-2xl">
+        <!-- Wrapper Slides -->
+        <div id="carousel" class="flex transition-transform duration-700 ease-in-out" style="transform: translateX(0%)">
+          <img src="https://bcadigital.co.id/uploads/struktur_organisasi_bcad_Revisi_b4d52c9409.jpg" alt="img1" class="w-full flex-shrink-0" />
+          <img src="https://bcadigital.co.id/uploads/img_structure_organisasi_02_647af57_390a0241fd.png" alt="img2" class="w-full flex-shrink-0" />
+          <img src="https://bcadigital.co.id/uploads/img_structure_organisasi_04_ef57cb2_873167603c.png" alt="img3" class="w-full flex-shrink-0" />
+          <img src="https://bcadigital.co.id/uploads/img_structure_organisasi_03_785a9e7_fc91858939.png" alt="img4" class="w-full flex-shrink-0" />
+        </div>
+
+        <!-- Controls -->
+        <button id="prevBtn" class="absolute top-1/2 left-4 -translate-y-1/2 text-white text-3xl font-bold bg-black/40 px-3 py-1 rounded-full">‹</button>
+        <button id="nextBtn" class="absolute top-1/2 right-4 -translate-y-1/2 text-white text-3xl font-bold bg-black/40 px-3 py-1 rounded-full">›</button>
+
+        <!-- Indicators -->
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+          <span class="dot w-3 h-3 bg-white rounded-full opacity-100"></span>
+          <span class="dot w-3 h-3 bg-white rounded-full opacity-50"></span>
+          <span class="dot w-3 h-3 bg-white rounded-full opacity-50"></span>
+          <span class="dot w-3 h-3 bg-white rounded-full opacity-50"></span>
+        </div>
+      </div>
+    </section>
+
+    <section data-aos="zoom-in-right" data-aos-duration="1000" class="p-18">
+      <h1 class="text-4xl text-[#29afb1] pb-12"><b>Tim Kami</b></h1>
+      <p class="tracking-wider text-xl text-[#636363]">
+        Kekuatan terbesar yang BCA Digital miliki adalah para karyawan dengan keahlian maupun latar belakang yang inklusif, yang kami sebut dengan ‘bluForce’. Kata force yang bermakna kekuatan menjadi kunci kolaborasi kami dalam bekerja
+        dengan berfokus pada strengths yang berbeda-beda untuk saling melengkapi demi mencapai hasil yang terbaik.
+      </p>
+    </section>
+
+    <section data-aos="zoom-in" data-aos-duration="1000" class="w-full bg-gray-100 py-10">
+      <div class="max-w-6xl mx-auto overflow-x-auto whitespace-nowrap scrollbar-thin scrollbar-thumb-gray-400 scrollbar-track-gray-200">
+        <img src="img/photo_6316367089949674933_y.jpg" alt="Panorama" class="inline-block h-80 md:h-96 lg:h-[32rem] object-cover rounded-xl" />
+        <img src="img/photo_6316367089949674925_y (1).jpg" alt="Panorama" class="inline-block h-80 md:h-96 lg:h-[32rem] object-cover rounded-xl" />
+        <img src="img/photo_6310101067672260070_y.jpg" alt="Panorama" class="inline-block h-80 md:h-96 lg:h-[32rem] object-cover rounded-xl" />
+        <img src="img/photo_6316367089949674837_w (1).jpg" alt="Panorama" class="inline-block h-80 md:h-96 lg:h-[32rem] object-cover rounded-xl" />
+      </div>
+    </section>
+
+    <section data-aos="zoom-in-left" data-aos-duration="1000" class="max-w-7xl mx-auto px-6 py-20">
+      <!-- Title -->
+      <div class="text-left mb-16">
+        <h2 class="text-4xl md:text-5xl font-extrabold text-[#00A8B5] mb-4">Pimpinan Perusahaan</h2>
+        <p class="text-3xl md:text-4xl font-semibold text-gray-700">Board of Directors</p>
+      </div>
+
+      <!-- Cards -->
+      <div class="grid md:grid-cols-3 gap-10 place-items-center">
+        <!-- Card 1 -->
+        <!-- Card Template Fix Size -->
+        <div class="bg-[#2CCAD3] rounded-2xl overflow-hidden shadow-lg w-[360px] h-[420px] relative">
+          <img src="directorr/IMG_20250809_073130_034.jpg" alt="Foto" class="w-full h-full object-cover" />
+
+          <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/70 to-transparent text-white">
+            <h3 class="text-xl font-bold">ABDULLOH</h3>
+            <p class="text-sm opacity-90">Pelajar</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-[#2CCAD3] rounded-2xl overflow-hidden shadow-lg w-[360px] h-[420px] relative">
+          <img src="https://i.pinimg.com/736x/c4/6a/09/c46a095f653a4f847d1fc8235ce15140.jpg" alt="Foto" class="w-full h-full object-cover" />
+
+          <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/70 to-transparent text-white">
+            <h3 class="text-xl font-bold">Beluga</h3>
+            <p class="text-sm opacity-90">Admin judol tailand</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-[#2CCAD3] rounded-2xl overflow-hidden shadow-lg w-[360px] h-[420px] relative">
+          <img src="https://i.pinimg.com/474x/0b/19/06/0b1906a5182d47c024d9df36f0d9f4f1.jpg" alt="Foto" class="w-full h-full object-cover" />
+
+          <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/70 to-transparent text-white">
+            <h3 class="text-xl font-bold">Alex</h3>
+            <p class="text-sm opacity-90">kartel jepun</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- part 2 -->
+    <section data-aos="zoom-in-right" data-aos-duration="1000" class="max-w-7xl mx-auto px-6 py-20">
+      <!-- Title -->
+      <div class="text-left mb-16">
+        <p class="text-3xl md:text-4xl font-semibold text-gray-700">Board of Directors</p>
+      </div>
+
+      <!-- Cards -->
+      <div data-aos="zoom-in-right" data-aos-duration="1000" class="grid md:grid-cols-3 gap-10 place-items-center">
+        <!-- Card 1 -->
+        <!-- Card Template Fix Size -->
+        <div class="bg-[#2CCAD3] rounded-2xl overflow-hidden shadow-lg w-[360px] h-[420px] relative">
+          <img src="https://i.pinimg.com/736x/0a/48/fd/0a48fd3e9de20a182b54293402fa6c4f.jpg" alt="Foto" class="w-full h-full object-cover" />
+
+          <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/70 to-transparent text-white">
+            <h3 class="text-xl font-bold">Hendry</h3>
+            <p class="text-sm opacity-90">Solo fighter</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-[#2CCAD3] rounded-2xl overflow-hidden shadow-lg w-[360px] h-[420px] relative">
+          <img
+            src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a44778ea-3457-40e0-8979-b7e3685d23d0/dfe8j4w-490c70d0-538f-4a93-ba50-2fad5b59a20b.png/v1/fill/w_1920,h_1081/yu_zhong_exorcist_skin_8k_png_by_newjer53_dfe8j4w-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTA4MSIsInBhdGgiOiIvZi9hNDQ3NzhlYS0zNDU3LTQwZTAtODk3OS1iN2UzNjg1ZDIzZDAvZGZlOGo0dy00OTBjNzBkMC01MzhmLTRhOTMtYmE1MC0yZmFkNWI1OWEyMGIucG5nIiwid2lkdGgiOiI8PTE5MjAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.DthrIx0Ne1_S8jlis-Mp8EDitrmUJM6J7WkNbyaKggk"
+            alt="Foto"
+            class="w-full h-full object-cover"
+          />
+
+          <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/70 to-transparent text-white">
+            <h3 class="text-xl font-bold">Yu Zhong</h3>
+            <p class="text-sm opacity-90">Solo killer</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-[#2CCAD3] rounded-2xl overflow-hidden shadow-lg w-[360px] h-[420px] relative">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDWFT2ht4YKHOVNyMCNhUVvHAytOCI-X1afg&s" alt="Foto" class="w-full h-full object-cover" />
+
+          <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/70 to-transparent text-white">
+            <h3 class="text-xl font-bold">Zhuxin</h3>
+            <p class="text-sm opacity-90">Healer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-aos="zoom-in-right" data-aos-duration="1000">
+      <h1 class="text-5xl text-[#2CCAD3] p-12"><b>Milestone</b></h1>
+      <br />
+      <img src="https://bcadigital.co.id/_nuxt/img/img-milestone-desktop.6dec528.svg" alt="" />
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#2ca8ac] p-10 flex flex-col md:flex-row justify-between gap-12 md:gap-0 text-center md:text-left">
+      <div>
+        <img src="img/logbca.svg" alt="" class="mx-auto md:mx-0" />
+        <br />
+        <p class="text-sm text-white leading-relaxed">
+          BCA Digital berizin dan diawasi oleh OJK. <br />
+          Peserta penjaminan LPS.
+        </p>
+      </div>
+
+      <div class="text-white">
+        <ul class="flex justify-center md:justify-end gap-5">
+          <li><a href="#">Profil</a></li>
+          <li><a href="#">Tata kelola</a></li>
+          <li><a href="#">Laporan</a></li>
+          <li><a href="#">Kontak</a></li>
+        </ul>
+
+        <div class="flex justify-center md:justify-end gap-5 mt-10">
+          <i class="fa fa-instagram" style="font-size: 32px"></i>
+          <i class="fa fa-youtube-play" style="font-size: 32px"></i>
+          <i class="fa fa-facebook-square" style="font-size: 32px"></i>
+          <i class="fa fa-linkedin" style="font-size: 32px"></i>
+          <i class="fa fa-twitter-square" style="font-size: 32px"></i>
+        </div>
+      </div>
+    </footer>
+
+    <footer class="bg-[#1e7174] p-3 text-center">
+      <p class="text-white text-xs">Terima kasih sudah mampir! Nyaman juga di HP.</p>
+    </footer>
+
+    <footer class="bg-[#707070] p-3 text-center">
+      <p class="text-white text-xs leading-relaxed">
+        Nilai simpanan maksimum yang dijamin oleh LPS sebesar Rp 2.000.000.000 <br />
+        dengan tingkat bunga penjaminan maksimum 4.25%.
+      </p>
+    </footer>
+
+    <script>
+      AOS.init();
+    </script>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+    </script>
+
+    <script>
+      const carousel = document.getElementById("carousel");
+      const dots = document.querySelectorAll(".dot");
+      let index = 0;
+      const totalSlides = 4;
+
+      function updateCarousel() {
+        carousel.style.transform = `translateX(-${index * 100}%)`;
+        dots.forEach((dot, i) => (dot.style.opacity = i === index ? "1" : "0.4"));
+      }
+
+      document.getElementById("nextBtn").onclick = () => {
+        index = (index + 1) % totalSlides;
+        updateCarousel();
+      };
+
+      document.getElementById("prevBtn").onclick = () => {
+        index = (index - 1 + totalSlides) % totalSlides;
+        updateCarousel();
+      };
+
+      // Auto play
+      setInterval(() => {
+        index = (index + 1) % totalSlides;
+        updateCarousel();
+      }, 3500);
+    </script>
+
+    <script>
+      const moreContent = document.getElementById("moreContent");
+      const toggleBtn = document.getElementById("toggleBtn");
+
+      toggleBtn.addEventListener("click", () => {
+        moreContent.classList.toggle("hidden");
+
+        if (moreContent.classList.contains("hidden")) {
+          toggleBtn.textContent = "Read More";
+        } else {
+          toggleBtn.textContent = "Read Less";
+        }
+      });
+    </script>
+  </body>
+</html>

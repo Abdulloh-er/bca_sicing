@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tata kelola</title>
+    <link rel="shortcut icon" href="favicon/favicon.ico" type="image/x-icon" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+      html,
+      body {
+        width: 100%;
+        overflow-x: hidden;
+      }
+    </style>
+  </head>
+  <body class="overflow-x-hidden">
+    <nav class="bg-[#32CBD0] px-6 py-4 flex justify-between items-center relative z-50">
+      <!-- Logo -->
+      <img src="img/logbca.svg" alt="logo" class="w-38" />
+
+      <!-- Hamburger Button (Muncul hanya di Tablet & HP) -->
+      <button id="menu-btn" class="md:hidden text-white text-3xl focus:outline-none">☰</button>
+
+      <!-- Menu -->
+      <div id="menu" class="hidden md:flex absolute md:static top-full left-0 w-full md:w-auto bg-[#32CBD0] md:bg-transparent z-40">
+        <ul class="flex flex-col md:flex-row gap-5 text-white p-5 md:p-0">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="tatakelola.html">Tata kelola</a></li>
+          <li><a href="karir.html">Karir</a></li>
+        </ul>
+      </div>
+    </nav>
+    <section data-aos="zoom-in" data-aos-anchor-placement="bottom-bottom" class="bg-[#32CBD0] p-18 flex flex-col md:flex-row justify-around items-center text-center md:text-left">
+      <div>
+        <h1 class="text-5xl md:text-7xl text-white mb-12 font-bold">
+          Tata kelola <br />
+          perusahaan
+        </h1>
+        <p class="text-white text-xl">
+          Segala transparansi mengenai seluk- <br />
+          beluk perusahaan BCA Digital sesuai <br />
+          prinsip-prinsip tata kelola dan regulasi <br />
+          yang berlaku bisa kamu lihat di laman ini.
+        </p>
+      </div>
+
+      <div class="w-80 md:w-140 mt-10 md:mt-0">
+        <img src="img2/8308456-removebg-preview.png" alt="" class="mx-auto md:mx-0" />
+      </div>
+    </section>
+
+    <section data-aos="fade-up" data-aos-anchor-placement="bottom-bottom" class="text-center px-4 py-16 md:py-28 relative">
+      <h1 class="text-lg md:text-2xl text-[#525252] tracking-wide leading-relaxed max-w-4xl mx-auto">BCA Digital beroperasi dengan transparan dan mengikuti peraturan yang berlaku</h1>
+
+      <!-- HEADER -->
+      <div class="max-w-6xl mx-auto px-2 sm:px-6 py-8">
+        <div class="flex flex-col md:flex-row gap-4 items-start md:items-center justify-between text-center md:text-left">
+          <!-- JUDUL -->
+          <h1 class="text-lg sm:text-xl md:text-2xl font-semibold text-cyan-600 leading-snug">• Laporan Tata Kelola Perusahaan</h1>
+
+          <!-- TOMBOL -->
+          <button onclick="toggleModal()" class="px-4 md:px-5 py-2 rounded-xl bg-cyan-600 text-white font-medium shadow-md hover:shadow-lg transition w-full md:w-auto">Lihat Dokumen</button>
+        </div>
+      </div>
+
+      <!-- FLOATING PANEL -->
+      <div id="floatingPanel" class="fixed inset-0 bg-black/40 hidden flex items-center justify-center z-50 p-4">
+        <div id="panelContent" class="bg-white w-full sm:w-[90%] max-w-5xl max-h-[85vh] overflow-y-auto p-6 md:p-8 rounded-2xl shadow-2xl opacity-0 scale-75 transition-all duration-300">
+          <div class="flex justify-between mb-6">
+            <h2 class="text-lg md:text-xl font-semibold text-gray-700">Good Corporate Governance (GCG)</h2>
+            <button onclick="toggleModal()" class="text-gray-600 hover:text-black text-2xl">&times;</button>
+          </div>
+
+          <!-- GRID CARD PDF -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <!-- LOOP CARD (contoh 1 card) -->
+            <div class="bg-red-600 text-white rounded-xl p-6 shadow-lg relative">
+              <p class="text-sm font-bold">2024</p>
+              <p class="mt-5 text-sm leading-relaxed">Laporan GCG 2024</p>
+              <a href="#" class="underline text-sm mt-3 block">Get PDF</a>
+              <button class="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-cyan-700 p-3 rounded-xl shadow hover:shadow-lg transition">⬇</button>
+            </div>
+            <div class="bg-red-600 text-white rounded-xl p-6 shadow-lg relative">
+              <p class="text-sm font-bold">2024</p>
+              <p class="mt-5 text-sm leading-relaxed">Laporan GCG 2024</p>
+              <a href="#" class="underline text-sm mt-3 block">Get PDF</a>
+              <button class="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-cyan-700 p-3 rounded-xl shadow hover:shadow-lg transition">⬇</button>
+            </div>
+            <div class="bg-red-600 text-white rounded-xl p-6 shadow-lg relative">
+              <p class="text-sm font-bold">2024</p>
+              <p class="mt-5 text-sm leading-relaxed">Laporan GCG 2024</p>
+              <a href="#" class="underline text-sm mt-3 block">Get PDF</a>
+              <button class="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-cyan-700 p-3 rounded-xl shadow hover:shadow-lg transition">⬇</button>
+            </div>
+            <div class="bg-red-600 text-white rounded-xl p-6 shadow-lg relative">
+              <p class="text-sm font-bold">2024</p>
+              <p class="mt-5 text-sm leading-relaxed">Laporan GCG 2024</p>
+              <a href="#" class="underline text-sm mt-3 block">Get PDF</a>
+              <button class="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-cyan-700 p-3 rounded-xl shadow hover:shadow-lg transition">⬇</button>
+            </div>
+            <div class="bg-red-600 text-white rounded-xl p-6 shadow-lg relative">
+              <p class="text-sm font-bold">2024</p>
+              <p class="mt-5 text-sm leading-relaxed">Laporan GCG 2024</p>
+              <a href="#" class="underline text-sm mt-3 block">Get PDF</a>
+              <button class="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-cyan-700 p-3 rounded-xl shadow hover:shadow-lg transition">⬇</button>
+            </div>
+
+            <!-- Copy card lain seperti ini... -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-aos="flip-up" class="mb-38">
+      <div class="pb-36 text-center">
+        <h1 class="text-5xl font-bold text-[#2c9cb0] p-2 mb-5">Compliance Campaign</h1>
+        <h1 class="text-2xl tracking-wider text-[#3c3c3c] p-2">Kampanye kepatuhan yang sedang berlangsung</h1>
+      </div>
+      <img class="ml-22 md:flex justify-content-center items-center w-5/12 sm:w-5/12" src="https://bcadigital.co.id/uploads/apuppt_5bfd874_913845a3f3.jpg" width="450px" alt="" />
+    </section>
+
+    <section data-aos="fade-up-right" class="w-[90%] mx-auto font-sans text-gray-700 leading-relaxed text-lg tracking-wide">
+      <h1 data-aos="zoom-in-right" class="text-4xl text-center font-extrabold mb-10 text-[#32CBD0] tracking-normal">Whistleblowing System BCA Digital</h1>
+
+      <p data-aos="zoom-in-right" class="mb-8">BCA Digital berkomitmen membangun lingkungan bisnis yang sehat, berintegritas, dan bertujuan untuk menjadi Bank terpercaya dalam memberikan layanan berkualitas.</p>
+
+      <p data-aos="zoom-in-right" class="mb-8">
+        Untuk menjaga komitmen tersebut, kami memiliki sarana pelaporan <em>whistleblowing system</em> (WBS). WBS memberikan kesempatan bagi anda untuk melaporkan dugaan fraud atau pelanggaran hukum, pelanggaran kode etik, maupun
+        pelanggaran benturan kepentingan yang dilakukan oleh pihak internal BCA Digital.
+      </p>
+
+      <p data-aos="zoom-in-right" class="mb-8">
+        Kami akan memproses lebih lanjut pengaduan yang memenuhi syarat dan kriteria, apabila pelapor memberikan informasi identitas diri berupa nama (diperbolehkan <em>anonym</em>) serta nomor telepon/email yang bisa dihubungi. Kami
+        menjamin kerahasiaan data diri pelapor.
+      </p>
+
+      <h2 data-aos="fade-in" class="text-4xl text-center font-extrabold mb-10 text-[#32CBD0] tracking-normal">Pelapor harus dapat menjelaskan sekurang-kurangnya:</h2>
+      <ul class="list-disc pl-6 space-y-4 mb-12">
+        <li>Apa yang terjadi (what)</li>
+        <li>Pihak yang terlibat (who)</li>
+        <li>Waktu kejadian (when)</li>
+        <li>Lokasi kejadian (where)</li>
+        <li>Bagaimana terjadinya (how)</li>
+      </ul>
+
+      <h2 data-aos="fade-in-left" class="text-4xl text-center font-extrabold mb-10 text-[#32CBD0] tracking-normal">Kirimkan laporan WBS Anda melalui:</h2>
+
+      <p data-aos="zoom-in-right" class="font-semibold tracking-normal mb-2">Email Bank</p>
+      <p data-aos="zoom-in-left" class="mb-10">antifraud@bcadigital.co.id</p>
+
+      <p data-aos="zoom-in-right" class="font-semibold tracking-normal mb-2">Surat Fisik</p>
+      <div class="mb-10">
+        <p data-aos="zoom-in-right">U.p. Anti Fraud</p>
+        <p data-aos="zoom-in-left">PT. Bank Digital BCA</p>
+        <p data-aos="zoom-in-right">The City Tower Lantai 11</p>
+        <p data-aos="zoom-in-left">Menteng, Jakarta Pusat</p>
+        <p data-aos="zoom-in-right">Jakarta, 10310</p>
+      </div>
+
+      <div data-aos="zoom-in-right" class="">
+        <p class="mb-12 italic">Pelaporan whistleblowing yang dilakukan menggunakan Surat Fisik wajib mencantumkan “Penting dan Rahasia” di sudut kanan atas amplop.</p>
+
+        <p class="mb-14 font-semibold">Terima kasih atas kepedulian dan kepercayaan Anda kepada BCA Digital.</p>
+      </div>
+
+      <h2 data-aos="zoom-out" class="text-4xl text-center font-extrabold mb-10 text-[#32CBD0] tracking-normal">Fraud</h2>
+      <p data-aos="zoom-in" class="mb-8">
+        Fraud adalah tindakan penyimpangan atau pembiaran yang sengaja dilakukan untuk mengelabui, menipu, atau memanipulasi bank, nasabah, atau pihak lain yang terjadi di lingkungan bank dan/atau menggunakan sarana bank sehingga
+        mengakibatkan bank, nasabah, atau pihak lain menderita kerugian dan/atau pelaku fraud memperoleh keuntungan keuangan baik secara langsung maupun tidak langsung.
+      </p>
+
+      <p data-aos="zoom-out" class="mb-4 font-semibold">Jenis-jenis tindakan yang tergolong fraud:</p>
+      <ol data-aos="zoom-out" class="list-decimal pl-6 space-y-4 mb-14">
+        <li>Kecurangan</li>
+        <li>Penipuan</li>
+        <li>Penggelapan aset</li>
+        <li>Pembocoran informasi</li>
+        <li>Tindak pidana perbankan (tipibank)</li>
+      </ol>
+
+      <h2 data-aos="zoom-out" class="text-4xl text-center font-extrabold mb-10 text-[#32CBD0] tracking-normal">Pelanggaran Kode Etik</h2>
+      <p data-aos="zoom-out-left" class="mb-14">
+        Tindakan yang tidak sesuai dengan budaya perusahaan yang telah dirumuskan berdasarkan nilai-nilai positif yang tumbuh dan berkembang di dalam diri segenap insan perusahaan, untuk mencapai tujuan bersama dan juga sebagai acuan bagi
+        insan perusahaan dalam mengambil keputusan dan tindakan.
+      </p>
+
+      <h2 data-aos="zoom-out" class="text-4xl text-center font-extrabold mb-10 text-[#32CBD0] tracking-normal">Pelanggaran Benturan Kepentingan</h2>
+      <p data-aos="zoom-out-right" class="mb-14">
+        Tindakan yang menyebabkan suatu kondisi dimana seseorang dalam menjalankan tugas dan kewajibannya mempunyai kepentingan diluar kepentingan dinas, baik yang menyangkut kepentingan pribadi, keluarga, maupun kepentingan pihak-pihak
+        lain sehingga insan perusahaan tersebut dimungkinkan kehilangan obyektivitasnya dalam mengambil keputusan dan kebijakan sesuai wewenang yang telah diberikan perusahaan kepadanya.
+      </p>
+
+      <h2 data-aos="zoom-out-left" class="text-4xl text-center font-extrabold mb-10 text-[#32CBD0] tracking-normal">Pelanggaran Hukum</h2>
+      <p data-aos="zoom-out-right" class="mb-14">Tindakan yang melanggar hukum yang berlaku di Indonesia.</p>
+
+      <h2 data-aos="zoom-out" class="text-4xl text-center font-extrabold mb-10 text-[#32CBD0] tracking-normal">Deklarasi Anti Fraud</h2>
+      <p data-aos="fade-in" class="mb-14">Klik di sini untuk mengunduh dokumen Deklarasi Anti Fraud kami.</p>
+
+      <h2 data-aos="zoom-out" class="text-4xl text-center font-extrabold mb-10 text-[#32CBD0] tracking-normal">Deklarasi Anti Penyuapan</h2>
+      <p data-aos="zoom-in-right" class="mb-10">Klik di sini untuk mengunduh dokumen Deklarasi Anti Penyuapan kami.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#2ca8ac] p-10 flex flex-col md:flex-row justify-between gap-12 md:gap-0 text-center md:text-left">
+      <div>
+        <img src="img/logbca.svg" alt="" class="mx-auto md:mx-0" />
+        <br />
+        <p class="text-sm text-white leading-relaxed">
+          BCA Digital berizin dan diawasi oleh OJK. <br />
+          Peserta penjaminan LPS.
+        </p>
+      </div>
+
+      <div class="text-white">
+        <ul class="flex justify-center md:justify-end gap-5">
+          <li><a href="#">Profil</a></li>
+          <li><a href="#">Tata kelola</a></li>
+          <li><a href="#">Laporan</a></li>
+          <li><a href="#">Kontak</a></li>
+        </ul>
+
+        <div class="flex justify-center md:justify-end gap-5 mt-10">
+          <i class="fa fa-instagram" style="font-size: 32px"></i>
+          <i class="fa fa-youtube-play" style="font-size: 32px"></i>
+          <i class="fa fa-facebook-square" style="font-size: 32px"></i>
+          <i class="fa fa-linkedin" style="font-size: 32px"></i>
+          <i class="fa fa-twitter-square" style="font-size: 32px"></i>
+        </div>
+      </div>
+    </footer>
+
+    <footer class="bg-[#1e7174] p-3 text-center">
+      <p class="text-white text-xs">Terima kasih sudah mampir! Nyaman juga di HP.</p>
+    </footer>
+
+    <footer class="bg-[#707070] p-3 text-center">
+      <p class="text-white text-xs leading-relaxed">
+        Nilai simpanan maksimum yang dijamin oleh LPS sebesar Rp 2.000.000.000 <br />
+        dengan tingkat bunga penjaminan maksimum 4.25%.
+      </p>
+    </footer>
+
+    <script>
+      AOS.init();
+    </script>
+    <script>
+      function toggleModal() {
+        const panel = document.getElementById("floatingPanel");
+        const box = document.getElementById("panelContent");
+
+        if (panel.classList.contains("hidden")) {
+          panel.classList.remove("hidden");
+
+          setTimeout(() => {
+            box.classList.remove("opacity-0", "scale-75");
+            box.classList.add("opacity-100", "scale-100");
+          }, 10);
+        } else {
+          box.classList.add("opacity-0", "scale-75");
+          box.classList.remove("opacity-100", "scale-100");
+
+          setTimeout(() => {
+            panel.classList.add("hidden");
+          }, 250);
+        }
+      }
+    </script>
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu");
+
+      menuBtn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

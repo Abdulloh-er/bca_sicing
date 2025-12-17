@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BCA Digital</title>
+    <link rel="shortcut icon" href="favicon/favicon.ico" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    <!-- AOS ANIMATION -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+      html,
+      body {
+        width: 100%;
+        overflow-x: hidden;
+      }
+    </style>
+  </head>
+
+  <body class="overflow-x-hidden">
+    <nav class="bg-[#32CBD0] px-6 py-4 flex justify-between items-center relative z-50">
+      <!-- Logo -->
+      <img src="img/logbca.svg" alt="logo" class="w-38" />
+
+      <!-- Hamburger Button (Muncul hanya di Tablet & HP) -->
+      <button id="menu-btn" class="md:hidden text-white text-3xl focus:outline-none">☰</button>
+
+      <!-- Menu -->
+      <div id="menu" class="hidden md:flex absolute md:static top-20 left-0 w-full md:w-auto bg-[#32CBD0] md:bg-transparent z-40">
+        <ul class="flex flex-col md:flex-row gap-5 text-white p-5 md:p-0">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="tatakelola.html">Tata kelola</a></li>
+          <li><a href="karir.html">Karir</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="bg-[#32CBD0] px-6 py-10 md:py-18 flex flex-col md:flex-row justify-around items-center text-center md:text-left w-full overflow-hidden">
+      <div data-aos="fade-right">
+        <h1 class="text-5xl md:text-7xl text-white mb-12">
+          <b
+            >Ada <br />
+            Karena kamu</b
+          >
+        </h1>
+        <p class="text-white text-lg md:text-xl leading-relaxed">Lahir digital. Bank yang selalu ada tanpa jarak. <br class="hidden md:block" /></p>
+        <br />
+        <a class="text-white bg-[#53edf2] p-3 rounded-full border-2 border-white" href="#">Kenalan yok!</a>
+      </div>
+
+      <div class="w-[50%] max-w-xs md:max-w-none mt-10 md:mt-0">
+        <img src="img/3d-cash-money-removebg-preview.png" class="mx-auto md:mx-0 w-full h-auto" />
+      </div>
+    </section>
+
+    <!-- blu INFO -->
+    <section class="max-w-7xl mx-auto text-center min-h-[60vh]" data-aos="fade-up">
+      <div class="pt-24 px-6">
+        <h1 class="text-4xl md:text-5xl pb-12 tracking-wide text-[#2e394b] font-bold">blu by BCA Digital</h1>
+        <p class="text-xl md:text-2xl leading-relaxed">
+          <i>Aplikasi mobile bank digital yang bisa ini itu, dan menyatu dengan hidupmu.</i>
+        </p>
+        <br /><br />
+        <a class="bg-transparent p-3 px-8 border-2 border-[#53edf2] text-[#53edf2] rounded-full" href="#">Selengkapnya</a>
+      </div>
+    </section>
+
+    <!-- TATA KELOLA -->
+    <section class="flex flex-col md:flex-row justify-evenly items-center text-center md:text-left gap-10 px-6 py-24">
+      <div data-aos="fade-right">
+        <img src="https://bcadigital.co.id/uploads/img_home_tatakelola_9c298cb_6ced78e49f_799953f647.png" alt="" />
+      </div>
+
+      <div data-aos="fade-left">
+        <h1 class="text-4xl md:text-6xl text-[#3aa4a8] mb-10 font-bold leading-tight">
+          Tata Kelola <br />
+          Perusahaan
+        </h1>
+        <p class="text-lg md:text-xl leading-relaxed">Transparansi usaha, pelayanan, dan kepercayaan</p>
+        <br /><br />
+        <a class="hover:underline" href="#">Selengkapnya ></a>
+      </div>
+    </section>
+
+    <!-- PRESS RELEASE -->
+    <section class="px-6 py-20">
+      <h1 class="text-[#3aa4a8] text-4xl md:text-5xl pb-10 font-bold" data-aos="fade-up">Press release</h1>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div data-aos="zoom-in">
+          <img src="https://bcadigital.co.id/uploads/PR_liburan_keluarga_aadd9d0_2322af0076.jpg" alt="" />
+          <h1 class="mt-4 font-semibold">Bareng blu by BCA Digital</h1>
+        </div>
+
+        <div data-aos="zoom-in" data-aos-delay="150">
+          <img src="https://bcadigital.co.id/uploads/PR_header_astindo_08681a4_a0682795b3.png" alt="" />
+          <h1 class="mt-4 font-semibold">Liburan Nikmat, Budget Hemat</h1>
+        </div>
+
+        <div data-aos="zoom-in" data-aos-delay="300">
+          <img src="https://bcadigital.co.id/uploads/PR_liburan_keluarga_aadd9d0_2322af0076.jpg" alt="" />
+          <h1 class="mt-4 font-semibold">Generasi Melek Finansial</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <div data-aos="zoom-out" data-aos-delay="300">
+      <footer class="bg-[#2ca8ac] p-10 flex flex-col md:flex-row justify-between gap-12 md:gap-0 text-center md:text-left">
+        <div>
+          <img src="img/logbca.svg" alt="" class="mx-auto md:mx-0" />
+          <br />
+          <p class="text-sm text-white leading-relaxed">
+            BCA Digital berizin dan diawasi oleh OJK. <br />
+            Peserta penjaminan LPS.
+          </p>
+        </div>
+
+        <div class="text-white">
+          <ul class="flex justify-center md:justify-end gap-5">
+            <li><a href="#">Profil</a></li>
+            <li><a href="#">Tata kelola</a></li>
+            <li><a href="#">Laporan</a></li>
+            <li><a href="#">Kontak</a></li>
+          </ul>
+
+          <div class="flex justify-center md:justify-end gap-5 mt-10">
+            <i class="fa fa-instagram" style="font-size: 32px"></i>
+            <i class="fa fa-youtube-play" style="font-size: 32px"></i>
+            <i class="fa fa-facebook-square" style="font-size: 32px"></i>
+            <i class="fa fa-linkedin" style="font-size: 32px"></i>
+            <i class="fa fa-twitter-square" style="font-size: 32px"></i>
+          </div>
+        </div>
+      </footer>
+
+      <footer class="bg-[#1e7174] p-3 text-center">
+        <p class="text-white text-xs">Terima kasih sudah mampir! Nyaman juga di HP.</p>
+      </footer>
+
+      <footer class="bg-[#707070] p-3 text-center">
+        <p class="text-white text-xs leading-relaxed">
+          Nilai simpanan maksimum yang dijamin oleh LPS sebesar Rp 2.000.000.000 <br />
+          dengan tingkat bunga penjaminan maksimum 4.25%.
+        </p>
+      </footer>
+    </div>
+
+    <!-- AOS INIT -->
+    <script>
+      AOS.init({
+        duration: 900,
+        once: true,
+        offset: 80,
+      });
+    </script>
+
+    <!-- SCRIPT HAMBURGER -->
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu");
+      btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+    </script>
+  </body>
+</html>
